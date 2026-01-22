@@ -1,0 +1,20 @@
+<table class="table table-bordered border-primary mt-3">
+  <thead>
+  <tr>
+    <th>Code</th>
+    <th>Type</th>
+    <th>Capacité</th>
+    <th>Compagnie</th>
+  </tr>
+  </thead>
+  <tbody>
+    @for (avion of avions; track avion.id) {
+      <tr>
+        <td>{{ avion.code }}</td>
+        <td>{{ avion.type }}</td>
+        <td>{{ avion.capacite }}</td>
+        <td>{{ avion.compagnie }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
