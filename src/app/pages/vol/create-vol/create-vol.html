@@ -1,1 +1,42 @@
-<p>create-vol works!</p>
+
+<div class="row">
+  <div class="col-3">
+  </div>
+  <div class="col-6">
+    <div class="card mt-4 " >
+      <div class="card-header">
+        <div class="card-title">
+          <h2>Ajouter un nouvel Avion</h2>
+        </div>
+      </div>
+      <div class="card-body">
+        imports: [RouterOutlet, Dashbord],
+        <form [FormGroup]="form" (ngSubmit)="createVol()">
+          <div class="form-group">
+            <div class="mb-3">
+              <label for="nom" class="form-label">Depart :</label>
+              <input type="text" class="form-control" formControlName="depart"   placeholder="Entrez le lieu du depart">
+            </div>
+            <div class="mb-3">
+              <label for="nom" class="form-label">Arrivée :</label>
+              <input type="text" class="form-control" formControlName="arrivee"  placeholder="Entrez le lieu d'arrivée">
+            </div>
+            <div class="mb-3">
+              <label for="nom" class="form-label">Date Depart:</label>
+              <input type="date" class="form-control" formControlName="dateDepart"  placeholder="Entrez la date de depart">
+            </div>
+            <div class="mb-3">
+              <label for="nom" class="form-label">Date :</label>
+              <input type="date" class="form-control" formControlName="dateArrivee"  placeholder="Entrez la date d'arrivée">
+            </div>
+            <div class="mb-3 d-flex justify-content-center">
+              <button class="btn btn-primary btn-lg mt-3 mb-2" role="button" type="submit"> Ajouter </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="col-3">
+  </div>
+</div>

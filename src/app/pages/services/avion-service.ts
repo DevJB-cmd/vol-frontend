@@ -21,7 +21,7 @@ export class AvionService {
   }
 
   save(avion: Avion): Observable<Avion> {
-    return this.http.post<Avion>(API_URL , avion);
+    return this.http.post<Avion>(API_URL+"save" , avion);
   }
 
   findById(id: any): Observable<Avion> {

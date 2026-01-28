@@ -1,1 +1,54 @@
-<p>create-aeroport works!</p>
+
+<div class="row">
+  <div class="col-3">
+  </div>
+  <div class="col-6">
+    <div class="card mt-4 " >
+      <div class="card-header">
+        <div class="card-title">
+          <h2>Ajouter un nouvel Aeroport</h2>
+        </div>
+      </div>
+      <div class="card-body">
+        <form (ngSubmit)="createAeroport()">
+          <div class="form-group">
+            <div class="mb-3">
+              <label for="nom" class="form-label">Code :</label>
+              <input type="text" class="form-control" [(ngModel)]="aeroport.code" id="code" name="code" placeholder="Entrez le code">
+            </div>
+            <div class="mb-3">
+              <label for="nom" class="form-label">Nom :</label>
+              <input type="text" class="form-control" [(ngModel)]="aeroport.nom" id="nom" name="nom" placeholder="Entrez le nom">
+            </div>
+            <div class="mb-3">
+              <label for="nom" class="form-label">Capacite:</label>
+              <input type="text" class="form-control" [(ngModel)]="aeroport.ville" id="ville" name="ville" placeholder="Entrez la ville">
+            </div>
+            <div class="mb-3">
+              <label for="nom" class="form-label">Compagnie :</label>
+              <input type="text" class="form-control" [(ngModel)]="aeroport.pays" id="pays" name="pays" placeholder="Entrez le pays">
+            </div>
+            <div class="mb-3">
+              <label for="avion" class="form-label" >Choisir un avion :</label>
+              <select class="form-select" id="avion" name="avion" [(ngModel)]="aeroport.avion">
+                <option [ngValue]="null" disabled selected>Open this select menu</option>
+                @for (avion of avions; track avion.id) {
+                  <option [ngValue]="avion">
+                    {{ avion.code }} - {{ avion.type }} (Cap: {{ avion.capacite }}) de {{ avion.compagnie }}
+                  </option>
+                }
+              </select>
+            </div>
+
+
+            <div class="mb-3 d-flex justify-content-center">
+              <button class="btn btn-primary btn-lg mt-3 mb-2" role="button" type="submit"> Ajouter </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="col-3">
+  </div>
+</div>

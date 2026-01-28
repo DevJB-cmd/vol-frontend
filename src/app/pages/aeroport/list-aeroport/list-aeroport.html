@@ -1,1 +1,25 @@
-<p>list-aeroport works!</p>
+<a class="btn btn-primary btn-lg mt-3 mb-2" href="create-aeroport" role="button">Ajouter Aeroport</a>
+<table class="table table-bordered border-primary mt-3">
+  <thead>
+  <tr>
+    <th>Code</th>
+    <th>Nom</th>
+    <th>Ville</th>
+    <th>pays</th>
+    <th>Avion</th>
+    <th>Action</th>
+  </tr>
+  </thead>
+  <tbody>
+    @for (aeroport of aeroports; track aeroport.id) {
+      <tr>
+        <td>{{ aeroport.code }}</td>
+        <td>{{ aeroport.nom }}</td>
+        <td>{{ aeroport.ville }}</td>
+        <td>{{ aeroport.pays }}</td>
+        <td>{{ aeroport.avion?.type }}</td>
+        <td><button class="btn btn-warning btn-sm" (click)="update(aeroport.id)">Modifier</button> <button class="btn btn-danger btn-sm">Supprimer</button></td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,1 +1,41 @@
-<p>create-avion works!</p>
+
+<div class="row">
+  <div class="col-3">
+  </div>
+  <div class="col-6">
+    <div class="card mt-4 " >
+    <div class="card-header">
+      <div class="card-title">
+          <h2>Ajouter un nouvel Avion</h2>
+      </div>
+    </div>
+    <div class="card-body">
+        <form (ngSubmit)="createAvion()">
+          <div class="form-group">
+            <div class="mb-3">
+            <label for="nom" class="form-label">Code :</label>
+            <input type="text" class="form-control" [(ngModel)]="avion.code" id="code" name="code" placeholder="Entrez le code">
+            </div>
+            <div class="mb-3">
+            <label for="nom" class="form-label">Nom :</label>
+            <input type="text" class="form-control" [(ngModel)]="avion.type" id="nom" name="nom" placeholder="Entrez le nom">
+            </div>
+            <div class="mb-3">
+            <label for="nom" class="form-label">Capacite:</label>
+            <input type="text" class="form-control" [(ngModel)]="avion.capacite" id="ville" name="ville" placeholder="Entrez la ville">
+            </div>
+            <div class="mb-3">
+            <label for="nom" class="form-label">Compagnie :</label>
+            <input type="text" class="form-control" [(ngModel)]="avion.compagnie" id="pays" name="pays" placeholder="Entrez le pays">
+            </div>
+            <div class="mb-3 d-flex justify-content-center">
+            <button class="btn btn-primary btn-lg mt-3 mb-2" role="button" type="submit"> Ajouter </button>
+            </div>
+          </div>
+        </form>
+      </div>
+  </div>
+  </div>
+  <div class="col-3">
+  </div>
+</div>

@@ -7,6 +7,7 @@ import {AvionService} from '../../services/avion-service';
   imports: [],
   templateUrl: './list-avion.html',
   styleUrl: './list-avion.css',
+  standalone: true
 })
 export class ListAvion implements OnInit {
   //avionService =  inject(AvionService);

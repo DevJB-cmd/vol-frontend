@@ -1,1 +1,21 @@
-<p>list-vol works!</p>
+<a class="btn btn-primary btn-lg mt-3 mb-2" href="create-vol" role="button">Ajouter Vol</a>
+<table class="table table-bordered border-primary mt-3">
+  <thead>
+  <tr>
+    <th>Depart</th>
+    <th>Arrivée</th>
+    <th>Date Depart</th>
+    <th>Date d'Arrivée</th>
+  </tr>
+  </thead>
+  <tbody>
+    @for (vol of vols; track vol.id) {
+      <tr>
+        <td>{{ vol.depart }}</td>
+        <td>{{ vol.arrivee }}</td>
+        <td>{{ vol.dateDepart }}</td>
+        <td>{{ vol.dateArrivee }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
